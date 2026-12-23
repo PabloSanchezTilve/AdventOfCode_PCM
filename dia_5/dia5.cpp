@@ -14,9 +14,9 @@
  *   - Apoyo recibido: agrupacion de las clases de practicas en Practicas.h y
  *     simplificacion del programa principal del Dia 5 en dia5.cpp.
  *   - Prompt utilizado:"Reune las clases necesarias de las practicas en un
- *     unico fichero dia5.h y ayuda a plantear la solucion de este ejercicio en
+ *     unico fichero dia5.h y ayudame a plantear la solucion de este ejercicio en
  *     un .cpp aparte, lo mas simple y eficiente posible, con pocas funciones,
- *     sin librerias prohibidas y sin acentos ni caracteres especiales."
+ *     y sin acentos ni caracteres especiales."
  */
 
 #include "dia5.h"
