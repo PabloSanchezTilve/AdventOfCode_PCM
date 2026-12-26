@@ -11,6 +11,10 @@
  *   retroceder desde la posición objetivo hasta la semilla sin expandir la cadena.
  * 
  * - Prevenir errores de redondeo y desbordamiento numérico.
+ * 
+ * -Prompts utilizados:
+ *  1) ¿Cómo encuentro la letra exacta de una posición sin generar todo el string?
+ *  2) Según la rúbrica que te he adjuntado, ¿tengo correctamente el código?
  */
 #include <iostream>
 #include <fstream>
