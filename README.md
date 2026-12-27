@@ -16,7 +16,7 @@ Entrega grupal de **5 problemas de Advent of Code 2026** implementados en C++, c
 
 | **Día 11 Sprawling Warehouse** | **Árboles** + **Divide y vencerás** | `dia_11/` |
 
-| **Día 12 Unfathomable Workshop** | **Programación dinámica (memoria dinámica)** | `[dia_12/]` |
+| **Día 12 Unfathomable Workshop** | **Programación dinámica (memoria dinámica)** | `day_12/` |
 
 ### Motivación de la elección por problema
 
