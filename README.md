@@ -19,7 +19,7 @@ Entrega grupal de **5 problemas de Advent of Code 2026** implementados en C++, c
 ### Motivación de la elección por problema
 
 - **Día 1 — Dusty Shed:** Elegido para representar **Tablas hash** reutilizando directamente `HashTable.h` de las prácticas de laboratorio. En vez de resolverlo ordenando frecuencias con fuerza bruta, adaptamos la tabla con hash polinómico (base 131), capacidad prima (`10007`), método `increment()` y obtención simultánea de los 3 IDs más y menos frecuentes en una sola pasada (`obtenerTop3YMin3`).
-- 
+  
 - **Día 5 — Rhythmic Factory:** Elegido para **Grafos** porque permite modelar de forma muy limpia un **grafo dirigido implícito** donde cada valor en pantalla es un vértice y cada botón es una arista. Se resuelve con **BFS** mediante una cola FIFO construida sobre `std::vector` y un índice de lectura. Además, combina dos estructuras según el dominio: `HashTable<int>` (de prácticas, agrupada en `dia5.h`) en la Parte 1 —donde no hay límite de dígitos y se poda al superar 3 pulsaciones.
 - 
 - **Día 8 — Word Pass:** Elegido para **Divide y vencerás** porque la Parte 2 añade un desplazamiento al índice inicial, haciendo imposible construir la cadena en memoria. Nos resultó especialmente interesante plantear una reducción inversa recursiva que retrocede desde la posición objetivo hasta la semilla evitando errores de redondeo (`sqrt`) y desbordamientos numéricos en `long long`.
