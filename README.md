@@ -12,11 +12,11 @@ Entrega grupal de **5 problemas de Advent of Code 2026** implementados en C++, c
 
 | **Día 5: Rhythmic Factory** | **Grafos** + **Tablas hash** | `dia_5/` |
 
-| **Día 8 Word Pass** | **Divide y vencerás** | `day_8/` |
+| **Día 8: Word Pass** | **Divide y vencerás** | `day_8/` |
 
-| **Día 11 Sprawling Warehouse** | **Árboles** + **Divide y vencerás** | `dia_11/` |
+| **Día 11: Sprawling Warehouse** | **Árboles** + **Divide y vencerás** | `dia_11/` |
 
-| **Día 12 Unfathomable Workshop** | **Programación dinámica (memoria dinámica)** | `day_12/` |
+| **Día 12: Unfathomable Workshop** | **Programación dinámica (memoria dinámica)** | `day_12/` |
 
 ### Motivación de la elección por problema
 
