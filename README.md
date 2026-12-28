@@ -34,8 +34,15 @@ Entrega grupal de **5 problemas de Advent of Code 2026** implementados en C++, c
 
 ## Estructura, compilación y ejecución
 
-Cada día está contenido en su propia carpeta con sus `.cpp` y `.h` mediante inclusiones relativas (el indicador `-std=c++11` asegura compatibilidad con `stoll`, `to_string`, `nullptr` y bucles basados en rango).
+## Estructura, compilación y ejecución
+
+Cada día está en su propia carpeta con su `.cpp`, todas sus cabeceras `.h` (incluidas mediante rutas relativas) y su fichero de entrada. Para compilar y ejecutar hay que situarse primero dentro de la carpeta correspondiente:
+
+```bash
+cd <carpeta_del_dia>
+g++ -std=c++11 <archivo.cpp> -o <ejecutable>
+./<ejecutable>
 
 ## IA
 
-El uso de herramientas IA en los códigos está puesto en comentarios en cada código de cada día por separado. 
+Se ha empleado como única herramienta de IA la suscripción de gemini para estudiantes que ofrece la universidad.El uso detallado de herramientas IA en los códigos está puesto en comentarios en cada código de cada día por separado.
