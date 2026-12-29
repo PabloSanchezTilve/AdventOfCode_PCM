@@ -15,6 +15,9 @@
  * -Prompts utilizados:
  *  1) ¿Cómo encuentro la letra exacta de una posición sin generar todo el string?
  *  2) Según la rúbrica que te he adjuntado, ¿tengo correctamente el código?
+ *  Compilado y probado con day8.txt:
+ *   Parte 1 --> Contraseña inicial: gvcnrpvcfwrngvcn
+ *   Parte 2 --> Contraseña actualizada: gnfwrrncvgnfrpvg
  */
 #include <iostream>
 #include <fstream>
