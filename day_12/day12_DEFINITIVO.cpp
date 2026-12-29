@@ -12,6 +12,8 @@
  * -Prompts utilizados:
  *  1) Si hay que expandir el mapa 8 veces se hace gigante y no me cabe en memoria. ¿Cómo lo puedo plantear en C++?
  *  2) Al ejecutarlo con day12.txt me está dando "Segmentation fault", ¿por qué puede ser?
+ *  Compilado y probado con day12.txt
+ *  Respuesta introduciendo day12.txt --> Pasos mínimos (tras 8 expansiones recursivas) = 940915655951060
  */
 
 #include <iostream>
