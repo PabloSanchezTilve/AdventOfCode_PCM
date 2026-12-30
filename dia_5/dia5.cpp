@@ -3,7 +3,7 @@
  *
  * Tecnicas:
  *   - Grafo implicito (BFS) con cola FIFO sobre std::vector e indice de lectura.
- *   - Tabla hash de las practicas (HashTable<V> en Practicas.h) en Parte 1.
+ *   - Tabla hash de las practicas (HashTable<V> en dia5.h) en Parte 1.
  *   - Vector booleano de acceso directo en [0, 9999] en Parte 2.
  *
  * Bibliotecas usadas: dia5.h, <climits>, <fstream>, <iostream>,
@@ -11,12 +11,20 @@
  *
  * Uso responsable de IA:
  *   - Herramienta: Gemini.
- *   - Apoyo recibido: agrupacion de las clases de practicas en Practicas.h y
+ *   - Apoyo recibido: agrupacion de las clases de practicas en dia5.h y
  *     simplificacion del programa principal del Dia 5 en dia5.cpp.
- *   - Prompt utilizado:"Reune las clases necesarias de las practicas en un
+ 
+ *   - Prompt utilizado: "Reune las clases necesarias de las practicas en un
  *     unico fichero dia5.h y ayudame a plantear la solucion de este ejercicio en
  *     un .cpp aparte, lo mas simple y eficiente posible, con pocas funciones,
  *     y sin acentos ni caracteres especiales."
+ 
+ *   - Verificacion y adaptacion: partiendo de las clases de practicas (Node, List, ListLinked, Dict, TableEntry y HashTable), se reunieron
+ *     en dia5.h dejando el #include como ruta relativa en la misma carpeta. 
+ *     Compilado y probado con el ejemplo del enunciado y con day5.txt:
+ *     Test ejemplo -> Parte 1: 4268 | Parte 2: 35332647
+ *     day5.txt     -> Parte 1 (<= 3 pulsaciones): 19953 ([N] numeros distintos)
+ *                     Parte 2 (max. 4 digitos): 39567867 (8527 numeros distintos)
  */
 
 #include "dia5.h"
